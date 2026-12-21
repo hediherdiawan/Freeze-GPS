@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">GPS Freeze Pro</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_location">Lokasi</string>
+    <string name="nav_test_lab">Test Lab</string>
+    <string name="nav_privacy">Privasi</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="cd_radar_status">Visualisasi radar status GPS</string>
+    <string name="cd_map_canvas">Peta interaktif pemilih koordinat lokasi</string>
+    <string name="cd_refresh_location">Perbarui lokasi saat ini</string>
+    <string name="cd_open_settings">Buka pengaturan sistem Android</string>
+    <string name="cd_favorite_location">Simpan lokasi favorit</string>
+    <string name="cd_delete_item">Hapus item</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_share_export">Ekspor data lokal</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_zoom_in">Perbesar peta</string>
+    <string name="cd_zoom_out">Perkecil peta</string>
+    <string name="cd_center_location">Pusatkan ke lokasi saat ini</string>
+    <string name="cd_search_address">Cari alamat</string>
+    <string name="cd_clear_search">Hapus pencarian</string>
+    <string name="cd_copy_coords">Salin koordinat</string>
+    <string name="cd_app_icon">Ikon aplikasi</string>
+    <string name="cd_info_notice">Informasi transparansi</string>
+</resources>

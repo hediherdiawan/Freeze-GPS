@@ -1,0 +1,6 @@
+{
+  "name": "GPS Freeze Pro",
+  "description": "Aplikasi privasi lokasi, pemantauan akses, dan laboratorium pengujian GPS lokal untuk Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
